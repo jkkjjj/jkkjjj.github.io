@@ -120,6 +120,18 @@ h2 {
   grid-area: 1 / 1 / 2 / 2;
 }
 
+.profile-intro > div > p:first-child {
+  margin-bottom: 0.4em;
+}
+
+.profile-intro > div > p:first-child + p {
+  margin-top: 0;
+}
+
+.research-interests {
+  text-align: center;
+}
+
 .profile-photo {
   width: 126px;
   max-width: 100%;
