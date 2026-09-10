@@ -109,6 +109,125 @@ h2 {
   font-size: 32px;
 }
 
+.profile-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 180px;
+  column-gap: 32px;
+  align-items: start;
+}
+
+.profile-intro > .name {
+  grid-area: 1 / 1 / 2 / 2;
+}
+
+.profile-photo {
+  width: 126px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  grid-area: 1 / 2 / 3 / 3;
+  align-self: center;
+  margin: 20px 0 14px;
+}
+
+@media (max-width: 600px) {
+  .profile-intro {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .profile-photo {
+    grid-area: auto;
+    justify-self: center;
+    margin: 14px 0 0;
+  }
+}
+
+.research-section {
+  margin: 24px 2.5% 32px;
+}
+
+.publication-item {
+  display: grid;
+  grid-template-columns: minmax(0, 27fr) minmax(0, 73fr);
+  gap: 32px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.publication-thumbnail {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  object-fit: contain;
+}
+
+.publication-content {
+  min-width: 0;
+  line-height: 1.45;
+  text-align: left;
+}
+
+.publication-title {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.publication-tag {
+  display: inline-block;
+  font-size: 0.75em;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.2;
+  padding: 0.18em 0.5em;
+  margin-left: 0.55em;
+  border-radius: 4px;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.tag-evaluation {
+  background-color: #FCE8EE;
+}
+
+.tag-self-evolution {
+  background-color: #E7F1FF;
+}
+
+.tag-post-training {
+  background-color: #FFF4CC;
+}
+
+.publication-authors,
+.publication-venue,
+.publication-links {
+  margin: 0 0 6px;
+}
+
+.publication-description {
+  margin: 0;
+}
+
+.research-note {
+  margin-left: 4px;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+@media (max-width: 600px) {
+  .publication-item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .publication-thumbnail {
+    max-width: 180px;
+    justify-self: center;
+  }
+}
+
 .one {
   width: 160px;
   height: 160px;
@@ -128,6 +247,23 @@ h2 {
   transition: opacity .2s ease-in-out;
   -moz-transition: opacity .2s ease-in-out;
   -webkit-transition: opacity .2s ease-in-out;
+}
+
+.research-highlight {
+  padding: 0 0.12em;
+  border-radius: 2px;
+}
+
+.highlight-pink {
+  background-color: #FCE8EE;
+}
+
+.highlight-blue {
+  background-color: #E7F1FF;
+}
+
+.highlight-yellow {
+  background-color: #FFF4CC;
 }
 
 span.highlight {
